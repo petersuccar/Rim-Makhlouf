@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You 💌</title>
+</head>
+
+<body style="text-align:center; font-family:Arial; background:#ffe6f0;">
+
+  <h1>Solve this to unlock something special 😉</h1>
+
+  <iframe src="https://sudoku.com" width="400" height="500"></iframe>
+
+  <button onclick="showQuestion()">I finished!</button>
+
+  <div id="question" style="display:none; margin-top:20px;">
+    <h2>Are you ready for prom? 💃</h2>
+    <button onclick="yes()">Yes 💖</button>
+    <button onclick="no()">No 😅</button>
+  </div>
+
+  <script>
+    function showQuestion() {
+      document.getElementById("question").style.display = "block";
+    }
+
+    function yes() {
+      document.body.innerHTML = "<h1>Winner Winne chicken dinner🍗🍗 be ready RIM for prom🤩😍</h1>";
+    }
+
+    function no() {
+      alert("Wrong answer 😌 try again");
+    }
+  </script>
+
+</body>
+</html>
